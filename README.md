@@ -1,14 +1,9 @@
-# Number Pattern in C
 
-A simple C program to print a number pattern.
+# C Programming Practice
 
-## Output
+A collection of C programs covering patterns, recursion, and arrays.
 
-```
-1
-12
-123
-1234
-12345
-123456
-```
+## Programs
+- Number Pattern (`number_pattern.c`)
+- Factorial using Recursion (`factorial_recursion.c`)
+- Matrix Multiplication (`matrix_multiplication.c`)
